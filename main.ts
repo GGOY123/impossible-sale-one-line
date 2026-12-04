@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // Kept well under the 199-character cap so the pitch reads
 // in a single glance during paired judging.
 const saleLine =
-  "Snowmen: this $24 coat won't warm you. Insulation works both ways, keeping your cold in and spring out. Order before the thaw.";
+  "Snowmen: this $24 coat won't warm you. Insulation works both ways, so your cold stays in and spring stays out. Order while you're still solid.";
 
 const MAX_LINE_CHARS = 199;
 const lineChars = [...saleLine].length;
