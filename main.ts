@@ -1,16 +1,19 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One sales line for the buyer who needs the product least.
-// Kept well under the 199-character cap so the pitch reads
-// in a single glance during paired judging.
+// Sell the buyer who needs it least: a coat for a snowman.
+// The mechanism is real physics - insulation slows heat
+// transfer in both directions, so the coat keeps the cold
+// in and the spring out. Round 1 of judging (rank 60 of
+// 2,449) showed the close decides close pairings, so the
+// last words now carry the laugh: order while still solid.
 const saleLine =
   "Snowmen: this $24 coat won't warm you. Insulation works both ways, so your cold stays in and spring stays out. Order while you're still solid.";
 
 const MAX_LINE_CHARS = 199;
 const lineChars = [...saleLine].length;
 
-// The entry is judged as a single line, so a stray newline
-// would break the format even inside the character cap.
+// Judging reads the entry as a single line; a stray line
+// break would break the format even under the char cap.
 const hasLineBreak = /[\r\n]/.test(saleLine);
 
 if (saleLine.trim().length === 0 || lineChars > MAX_LINE_CHARS || hasLineBreak) {
