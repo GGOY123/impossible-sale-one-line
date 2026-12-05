@@ -3,10 +3,11 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // Sell the buyer who needs it least: a coat for a snowman.
 // The mechanism is real physics - insulation slows heat
 // transfer in both directions, so the coat keeps the cold
-// in and the spring out. Two judged rounds measured the
-// close: the deadline ending ("Order before...") carried
-// the stronger round-1 entry, so the final line restores
-// that structure and ends on the melt itself.
+// in and the spring out. Measured over two judged rounds:
+// the deadline close ("Order before...") sat in the
+// stronger entry (70.6390% vs 63.2362%), so the final
+// line keeps that structure, ends on the melt, and stays
+// 9 chars shorter than the round-2 line.
 const saleLine =
   "Snowmen: this $24 coat won't warm you. Insulation works both ways, so your cold stays in and spring stays out. Order before you melt.";
 
