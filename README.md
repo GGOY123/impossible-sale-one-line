@@ -6,12 +6,13 @@
 
 One line, one impossible sale: this program pitches a
 $24 coat to snowmen - insulation works both ways, so the
-coat keeps their cold in and the spring out. It writes
-the pitch to `/output/entry.txt` for pairwise judging.
+coat keeps their cold in and the spring out, and the
+order lands before the melt. It writes the pitch to
+`/output/entry.txt` for pairwise judging.
 
 ## Output
 
-The program writes a single line of 142 characters with
+The program writes a single line of 133 characters with
 no trailing newline. Before writing, it checks the line
 is non-empty, at most 199 characters, and free of line
 breaks, and refuses to write otherwise - the entry can
